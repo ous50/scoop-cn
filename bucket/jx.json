@@ -1,12 +1,12 @@
 {
-    "version": "3.17.136",
+    "version": "3.17.143",
     "description": "Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests",
     "homepage": "https://jenkins-x.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/jenkins-x/jx/releases/download/v3.17.136/jx-windows-amd64.zip",
-            "hash": "832cad084b67679117716c645fe7205254a490ce931aa57eaca0026e6548891a"
+            "url": "https://gh-proxy.org/https://github.com/jenkins-x/jx/releases/download/v3.17.143/jx-windows-amd64.zip",
+            "hash": "0741951ec4b6a22ac1f101b56ccf5d0704a6bf1ab34e31d501285204c9b04c2f"
         }
     },
     "pre_install": "Stop-Process -Name 'jx' -ErrorAction 'Ignore' -Verbose",
