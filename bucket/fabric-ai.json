@@ -1,20 +1,20 @@
 {
-    "version": "1.4.679",
+    "version": "1.4.685",
     "description": "An open-source framework for augmenting humans using AI.",
     "homepage": "https://danielmiessler.com/p/fabric-origin-story",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/danielmiessler/Fabric/releases/download/v1.4.679/fabric_Windows_x86_64.zip",
-            "hash": "66ca4ab443c3c58004d5480b97309eefae414070b7a94268aba764ca19b3c8c6"
+            "url": "https://gh-proxy.org/https://github.com/danielmiessler/Fabric/releases/download/v1.4.685/fabric_Windows_x86_64.zip",
+            "hash": "afe8fb4273191826dac3454924516f4f6532e9d18197adba21ff24c643eeb999"
         },
         "32bit": {
-            "url": "https://gh-proxy.org/https://github.com/danielmiessler/Fabric/releases/download/v1.4.679/fabric_Windows_i386.zip",
-            "hash": "db563ef2b018e93b22e430962e65928b02cf30e0cf283114ef6b2575b1553a25"
+            "url": "https://gh-proxy.org/https://github.com/danielmiessler/Fabric/releases/download/v1.4.685/fabric_Windows_i386.zip",
+            "hash": "fd31a92cd3b8e40e0289eec20f2898828e355ea9c7263097478e506ac22a12c4"
         },
         "arm64": {
-            "url": "https://gh-proxy.org/https://github.com/danielmiessler/Fabric/releases/download/v1.4.679/fabric_Windows_arm64.zip",
-            "hash": "e6855d68e88a429b80087c7f6880f572ead25d19b3b9c6f8e867c0f0208c83c7"
+            "url": "https://gh-proxy.org/https://github.com/danielmiessler/Fabric/releases/download/v1.4.685/fabric_Windows_arm64.zip",
+            "hash": "509c46b9f254ea86db3db3065904557b911a4d0bdd8e26852bde16dcb40d4de9"
         }
     },
     "bin": "fabric.exe",
